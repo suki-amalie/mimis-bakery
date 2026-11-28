@@ -69,7 +69,7 @@ Before publishing:
    - the Mimi button
    - photos and prices
 
-After committing to the GitHub repository's main branch, GitHub Pages usually publishes it automatically. View and refresh the live site at https://suki-amalie.github.io/mimis-bakery/. The change may take a little time to appear.
+Opening the local website only shows changes saved on that computer. To make an edit appear on the public website, commit it and push it to the repository's `main` branch (or merge its pull request into `main`). GitHub Pages then publishes the update; it may take a little while. View and refresh https://suki-amalie.github.io/mimis-bakery/ to check.
 
 ## 4. Add or change a product
 
@@ -265,7 +265,9 @@ Safe workflow:
 2. Make and preview the change.
 3. Test the page.
 4. Commit with a short specific message.
-5. Push to `main`, or open a pull request if available.
+5. Push the commit to `main`, or open a pull request and merge it into `main`.
+
+The public website does not show local edits or unmerged pull requests. After the change reaches `main`, GitHub Pages needs time to publish it. Then refresh https://suki-amalie.github.io/mimis-bakery/ to see the update.
 
 Example commit message:
 
